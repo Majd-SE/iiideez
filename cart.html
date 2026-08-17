@@ -33,13 +33,14 @@
 <body>
    <!-- ================= PAGE LOADER ================= -->
 
+    
     <div id="page-loader">
 
         <div class="loader-content">
 
             <img
                 src="img/llldeez glowed gif.gif"
-                alt="IIIDeez Load"
+                alt="IIIDeez Loading"
             >
 
         </div>
@@ -856,6 +857,21 @@
 
 <script src="cart.js"></script>
 <script src="navbar.js"></script>
+ <script>
+
+    window.addEventListener("load", function () {
+
+        const loader =
+            document.getElementById("page-loader");
+
+        if (!loader) return;
+
+        loader.classList.add("loaded");
+
+    });
+
+</script>
+
 </body>
 
 </html>
