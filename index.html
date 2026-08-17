@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IIIDeez | Custom 3D Printing</title>
+
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+   <!-- ================= PAGE LOADER ================= -->
+
+    <div id="page-loader">
+
+        <div class="loader-content">
+
+            <img
+                src="img/llldeez glowed gif.gif"
+                alt="IIIDeez Loading"
+            >
+
+        </div>
+
+    </div>
+    <!-- ================= NAVBAR ================= -->
+    <header>
+
+        <div id="navbar">
+
+            <a href="index.html" class="logo-badge">
+                <img src="./img/logo.png" alt="IIIDeez">
+            </a>
+
+            <nav>
+                <ul>
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="products.html">3D Services</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html" class="active">
+                            About us
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
+
+            <div class="navbar-icons">
+
+                <a href="cart.html"
+                   class="cart-link"
+                   aria-label="Cart">
+
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.7">
+
+                        <circle cx="9" cy="20" r="1.3" />
+                        <circle cx="17" cy="20" r="1.3" />
+
+                        <path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L21 8H6" />
+
+                    </svg>
+
+                    <span class="cart-count">0</span>
+
+                </a>
+
+
+                <!-- MOBILE MENU -->
+
+                <button class="mobile-menu-btn"
+                        id="mobileMenuBtn"
+                        aria-label="Open navigation">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= MOBILE NAVIGATION ================= -->
+
+        <div class="mobile-nav" id="mobileNav">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="products.html">
+                3D Services
+            </a>
+
+            <a href="about.html" class="active">
+                About us
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- ================= HERO ================= -->
+
+        <section class="hero">
+
+            <div class="blueprint-grid"></div>
+
+            <div class="scanner-line"></div>
+
+
+            <!-- ================= 3D HERO OBJECT ================= -->
+
+            <div class="hero-3d-object"
+                 id="hero3D">
+
+                <div id="threejs-container-ANIMATION_33"></div>
+
+            </div>
+
+
+            <!-- ================= HERO CARD ================= -->
+
+            <div class="hero-card glass-panel reveal">
+
+                <span class="hero-badge">
+
+                    <span class="dot"></span>
+
+                    IIIDEEZ
+
+                </span>
+
+
+                <h1>
+
+                    We print your ideas,
+
+                    <br>
+
+                    <span>
+                        with limitless precision
+                    </span>
+
+                </h1>
+
+
+                <p class="hero-sub">
+                    CUSTOM DESIGNS, PRINTED TO LIFE
+                </p>
+
+
+                <p class="hero-desc">
+
+                    Jordan's first custom 3D printing store.
+                    We turn your designs into real, tangible
+                    pieces with micron-level precision and
+                    premium materials — from figures and
+                    keychains to home and office decor.
+
+                </p>
+
+
+                <div class="hero-actions">
+
+                    <a href="#Products"
+                       class="btn btn-filled magnetic-btn">
+
+                        Start Your Order
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= BRAND MARK ================= -->
+
+        <div class="brand-mark">
+
+            <span class="bar-blue"></span>
+            <span class="bar-white"></span>
+            <span class="bar-orange"></span>
+
+        </div>
+
+
+        <!-- ================= CATEGORIES ================= -->
+
+        <section id="categories">
+
+            <div class="categories-grid">
+
+
+                <!-- HOME DECOR -->
+
+                <a href="products.html"
+                   class="category-card reveal">
+
+                    <span class="icon-wrap">
+
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.7">
+
+                            <path d="M4 11.5 12 5l8 6.5" />
+
+                            <path d="M6 10v9h12v-9" />
+
+                            <path d="M10 19v-5h4v5" />
+
+                        </svg>
+
+                    </span>
+
+                    <span>
+                        Home Decor
+                    </span>
+
+                </a>
+
+
+                <!-- OFFICE DECOR -->
+
+                <a href="products.html"
+                   class="category-card reveal">
+
+                    <span class="icon-wrap">
+
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.7">
+
+                            <rect x="3"
+                                  y="5"
+                                  width="18"
+                                  height="12"
+                                  rx="1.5" />
+
+                            <path d="M8 21h8M12 17v4" />
+
+                        </svg>
+
+                    </span>
+
+                    <span>
+                        Office Decor
+                    </span>
+
+                </a>
+
+
+                <!-- KEYCHAINS -->
+
+                <a href="products.html"
+                   class="category-card reveal">
+
+                    <span class="icon-wrap">
+
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.7">
+
+                            <circle cx="8"
+                                    cy="15"
+                                    r="3.2" />
+
+                            <path d="M10.3 12.7 19 4M15.5 8.5 18 11M18.5 5.5 21 8" />
+
+                        </svg>
+
+                    </span>
+
+                    <span>
+                        Keychains
+                    </span>
+
+                </a>
+
+
+                <!-- 3D TOYS -->
+
+                <a href="products.html"
+                   class="category-card reveal">
+
+                    <span class="icon-wrap">
+
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.7">
+
+                            <path d="M12 3 20 7.5v9L12 21 4 16.5v-9L12 3Z" />
+
+                            <path d="M12 3v9M4 7.5 12 12l8-4.5M12 21v-9" />
+
+                        </svg>
+
+                    </span>
+
+                    <span>
+                        3D Toys
+                    </span>
+
+                </a>
+
+
+                <!-- FIGURES -->
+
+                <a href="products.html"
+                   class="category-card reveal">
+
+                    <span class="icon-wrap">
+
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.7">
+
+                            <circle cx="12"
+                                    cy="5.5"
+                                    r="2.3" />
+
+                            <path d="M12 8v6M8 11h8M9 20l3-6 3 6" />
+
+                        </svg>
+
+                    </span>
+
+                    <span>
+                        Figures
+                    </span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PRODUCTS ================= -->
+
+        <section id="Products">
+
+            <div class="Products-header">
+
+                <h2>
+                    Latest Drops
+                </h2>
+
+            </div>
+
+
+            <div class="products-grid">
+
+
+                <!-- ================= PRODUCT 1 ================= -->
+
+                <article class="Products-container glow-hover reveal">
+
+                    <div class="product-image">
+
+                        <img src="img/batman.jpg"
+                             alt="Batman action figure">
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <span class="product-code">
+                            IIID-001
+                        </span>
+
+
+                        <h3>
+                            Batman
+                        </h3>
+
+
+                        <p>
+                            batman action figure
+                        </p>
+
+
+                        <div class="product-footer">
+
+                            <span class="product-price">
+                                35 JD
+                            </span>
+
+
+                            <button
+                                class="add-to-cart"
+                                data-id="product-1"
+                                data-name="Batman"
+                                data-price="35"
+                                data-image="img/batman.jpg"
+                                aria-label="batman action figure">
+
+                                <svg viewBox="0 0 24 24"
+                                     fill="none"
+                                     stroke="currentColor"
+                                     stroke-width="1.7">
+
+                                    <circle cx="9"
+                                            cy="20"
+                                            r="1.3" />
+
+                                    <circle cx="17"
+                                            cy="20"
+                                            r="1.3" />
+
+                                    <path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L21 8H6" />
+
+                                </svg>
+
+                                <span>
+                                    Add to Cart
+                                </span>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ================= PRODUCT 2 ================= -->
+
+                <article class="Products-container glow-hover reveal">
+
+                    <div class="product-image">
+
+                        <img src="img/fox.jpg"
+                             alt="Fox-shaped desk lamp">
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <span class="product-code">
+                            IIID-002
+                        </span>
+
+
+                        <h3>
+                            fox lamp
+                        </h3>
+
+
+                        <p>
+                            Fox-shaped desk lamp
+                        </p>
+
+
+                        <div class="product-footer">
+
+                            <span class="product-price">
+                                45 JD
+                            </span>
+
+
+                            <button
+                                class="add-to-cart"
+                                data-id="product-2"
+                                data-name="fox lamp"
+                                data-price="45"
+                                data-image="img/fox.jpg"
+                                aria-label="Fox-shaped desk lamp">
+
+                                <svg viewBox="0 0 24 24"
+                                     fill="none"
+                                     stroke="currentColor"
+                                     stroke-width="1.7">
+
+                                    <circle cx="9"
+                                            cy="20"
+                                            r="1.3" />
+
+                                    <circle cx="17"
+                                            cy="20"
+                                            r="1.3" />
+
+                                    <path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L21 8H6" />
+
+                                </svg>
+
+                                <span>
+                                    Add to Cart
+                                </span>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ================= PRODUCT 3 ================= -->
+
+                <article class="Products-container glow-hover reveal">
+
+                    <div class="product-image">
+
+                        <img src="img/pin.jpg"
+                             alt="Ghost-shaped pen holder">
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <span class="product-code">
+                            IIID-003
+                        </span>
+
+
+                        <h3>
+                            Pen holder
+                        </h3>
+
+
+                        <p>
+                            Ghost-shaped pen holder
+                        </p>
+
+
+                        <div class="product-footer">
+
+                            <span class="product-price">
+                                8 JD
+                            </span>
+
+
+                            <button
+                                class="add-to-cart"
+                                data-id="product-3"
+                                data-name="Pen holder"
+                                data-price="8"
+                                data-image="img/pin.jpg"
+                                aria-label="Ghost-shaped pen holder">
+
+                                <svg viewBox="0 0 24 24"
+                                     fill="none"
+                                     stroke="currentColor"
+                                     stroke-width="1.7">
+
+                                    <circle cx="9"
+                                            cy="20"
+                                            r="1.3" />
+
+                                    <circle cx="17"
+                                            cy="20"
+                                            r="1.3" />
+
+                                    <path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L21 8H6" />
+
+                                </svg>
+
+                                <span>
+                                    Add to Cart
+                                </span>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ================= PRODUCT 4 ================= -->
+
+                <article class="Products-container glow-hover reveal">
+
+                    <div class="product-image">
+
+                        <img src="img/holder.jpg"
+                             alt="Phone holder">
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <span class="product-code">
+                            IIID-004
+                        </span>
+
+
+                        <h3>
+                            Phone holder
+                        </h3>
+
+
+                        <p>
+                            A stylish and distinctive phone holder.
+                        </p>
+
+
+                        <div class="product-footer">
+
+                            <span class="product-price">
+                                30 JD
+                            </span>
+
+
+                            <button
+                                class="add-to-cart"
+                                data-id="product-4"
+                                data-name="Phone holder"
+                                data-price="30"
+                                data-image="img/holder.jpg"
+                                aria-label="A stylish and distinctive phone holder.">
+
+                                <svg viewBox="0 0 24 24"
+                                     fill="none"
+                                     stroke="currentColor"
+                                     stroke-width="1.7">
+
+                                    <circle cx="9"
+                                            cy="20"
+                                            r="1.3" />
+
+                                    <circle cx="17"
+                                            cy="20"
+                                            r="1.3" />
+
+                                    <path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L21 8H6" />
+
+                                </svg>
+
+                                <span>
+                                    Add to Cart
+                                </span>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer id="contact">
+
+        <div class="footer-content glass-panel">
+
+
+            <!-- FOOTER BRAND -->
+
+            <div class="footer-brand-panel">
+
+                <img src="./img/logo.png"
+                     alt="IIIDeez">
+
+                <p>
+
+                    IIIDeez is redefining what's possible
+                    through 3D printing — industrial-grade
+                    precision, results that exceed expectations.
+
+                </p>
+
+            </div>
+
+
+            <!-- FOOTER CONTACT -->
+
+            <div class="footer-contact-col">
+
+                <h3>
+                    Get in Touch
+                </h3>
+
+
+                <!-- EMAIL -->
+
+                <a href="mailto:Abdullahbadraan@gmail.com">
+
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.7">
+
+                        <rect x="3"
+                              y="5"
+                              width="18"
+                              height="14"
+                              rx="2" />
+
+                        <path d="m4 6.5 8 6 8-6" />
+
+                    </svg>
+
+                    Abdullahbadraan@gmail.com
+
+                </a>
+
+
+                <!-- LOCATION -->
+
+                <p>
+
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.7">
+
+                        <path d="M12 21s7-6.5 7-11.5A7 7 0 0 0 5 9.5C5 14.5 12 21 12 21Z" />
+
+                        <circle cx="12"
+                                cy="9.5"
+                                r="2.3" />
+
+                    </svg>
+
+
+                    <a href="https://maps.app.goo.gl/iGKWz7hDRVBwsNu78?g_st=ac"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        Amman, Jordan
+
+                    </a>
+
+                </p>
+
+
+                <!-- SOCIAL -->
+
+                <div class="footer-social">
+
+
+                    <!-- INSTAGRAM -->
+
+                    <a href="https://www.instagram.com/llldeez"
+                       target="_blank"
+                       rel="noopener"
+                       aria-label="Instagram">
+
+                        <svg viewBox="0 0 24 24">
+
+                            <path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 2 .25 2.4.42.6.24 1 .53 1.5 1 .4.4.7.9 1 1.5.2.4.4 1.2.4 2.4.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 2-.5 2.4a4 4 0 0 1-1 1.5c-.4.4-.9.7-1.5 1-.4.2-1.2.4-2.4.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-2-.3-2.4-.5a4 4 0 0 1-1.5-1 4 4 0 0 1-1-1.5c-.2-.4-.4-1.2-.4-2.4C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.3.3-2 .5-2.4.2-.6.5-1 1-1.5.4-.4.9-.7 1.5-1 .4-.2 1.2-.4 2.4-.4C8.4 2.2 8.8 2.2 12 2.2z" />
+
+                        </svg>
+
+                    </a>
+
+
+                    <!-- FACEBOOK -->
+
+                    <a href="https://www.facebook.com/share/1Dp1UNBGph/"
+                       target="_blank"
+                       rel="noopener"
+                       aria-label="Facebook">
+
+                        <svg viewBox="0 0 24 24">
+
+                            <path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.7-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.5 2.9h-2.3v7A10 10 0 0 0 22 12z" />
+
+                        </svg>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <p>
+                © IIIDEEZ · PRECISION 3D PRINTING · JORDAN 2026
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= THREE.JS ================= -->
+
+    <script src="https://ajax.googleapis.com/ajax/libs/threejs/r125/three.min.js"></script>
+
+
+    <script>
+
+        (function () {
+
+            const container =
+                document.getElementById(
+                    'threejs-container-ANIMATION_33'
+                );
+
+
+            if (!container) return;
+
+
+            const width =
+                container.clientWidth ||
+                window.innerWidth;
+
+
+            const height =
+                container.clientHeight ||
+                400;
+
+
+            const scene =
+                new THREE.Scene();
+
+
+            const camera =
+                new THREE.PerspectiveCamera(
+                    55,
+                    width / height,
+                    0.1,
+                    1000
+                );
+
+
+            camera.position.z = 5;
+
+
+            const renderer =
+                new THREE.WebGLRenderer({
+
+                    alpha: true,
+
+                    antialias: true
+
+                });
+
+
+            renderer.setSize(
+                width,
+                height
+            );
+
+
+            renderer.setPixelRatio(
+                Math.min(
+                    window.devicePixelRatio || 1,
+                    2
+                )
+            );
+
+
+            container.appendChild(
+                renderer.domElement
+            );
+
+
+            /* ================= LIGHTING ================= */
+
+            const ambientLight =
+                new THREE.AmbientLight(
+                    0xffffff,
+                    0.5
+                );
+
+
+            scene.add(
+                ambientLight
+            );
+
+
+            const pointLight1 =
+                new THREE.PointLight(
+                    0x00f0ff,
+                    2,
+                    10
+                );
+
+
+            pointLight1.position.set(
+                2,
+                2,
+                2
+            );
+
+
+            scene.add(
+                pointLight1
+            );
+
+
+            const pointLight2 =
+                new THREE.PointLight(
+                    0xe88331,
+                    2,
+                    10
+                );
+
+
+            pointLight2.position.set(
+                -2,
+                -2,
+                2
+            );
+
+
+            scene.add(
+                pointLight2
+            );
+
+
+            /* ================= OBJECT ================= */
+
+            const group =
+                new THREE.Group();
+
+
+            const geometry =
+                new THREE.IcosahedronGeometry(
+                    1.5,
+                    1
+                );
+
+
+            /* WIREFRAME */
+
+            const wireframe =
+                new THREE.WireframeGeometry(
+                    geometry
+                );
+
+
+            const material =
+                new THREE.LineBasicMaterial({
+
+                    color: 0x4FA3D8,
+
+                    transparent: true,
+
+                    opacity: 0.9
+
+                });
+
+
+            const lines =
+                new THREE.LineSegments(
+                    wireframe,
+                    material
+                );
+
+
+            group.add(
+                lines
+            );
+
+
+            /* NODES */
+
+            const nodeGeo =
+                new THREE.SphereGeometry(
+                    0.055,
+                    8,
+                    8
+                );
+
+
+            const nodeMat =
+                new THREE.MeshPhongMaterial({
+
+                    color: 0xffffff,
+
+                    emissive: 0x00f0ff
+
+                });
+
+
+            const positions =
+                geometry.attributes
+                    .position
+                    .array;
+
+
+            for (
+                let i = 0;
+                i < positions.length;
+                i += 3
+            ) {
+
+                const node =
+                    new THREE.Mesh(
+                        nodeGeo,
+                        nodeMat
+                    );
+
+
+                node.position.set(
+
+                    positions[i],
+
+                    positions[i + 1],
+
+                    positions[i + 2]
+
+                );
+
+
+                group.add(
+                    node
+                );
+
+            }
+
+
+            /* ORANGE CORE */
+
+            const coreGeo =
+                new THREE.IcosahedronGeometry(
+                    0.8,
+                    0
+                );
+
+
+            const coreMat =
+                new THREE.MeshPhongMaterial({
+
+                    color: 0xe88331,
+
+                    emissive: 0xe88331,
+
+                    emissiveIntensity: 0.5,
+
+                    transparent: true,
+
+                    opacity: 0.6
+
+                });
+
+
+            const core =
+                new THREE.Mesh(
+                    coreGeo,
+                    coreMat
+                );
+
+
+            group.add(
+                core
+            );
+
+
+            scene.add(
+                group
+            );
+
+
+            /* ================= ANIMATION ================= */
+
+            function animate() {
+
+                requestAnimationFrame(
+                    animate
+                );
+
+
+                group.rotation.y +=
+                    0.005;
+
+
+                group.rotation.x +=
+                    0.003;
+
+
+                const time =
+                    Date.now() * 0.001;
+
+
+                const scale =
+                    1 +
+                    Math.sin(time * 2) *
+                    0.1;
+
+
+                core.scale.set(
+                    scale,
+                    scale,
+                    scale
+                );
+
+
+                renderer.render(
+                    scene,
+                    camera
+                );
+
+            }
+
+
+            animate();
+
+
+            /* ================= RESIZE ================= */
+
+            function resize() {
+
+                const w =
+                    container.clientWidth ||
+                    window.innerWidth;
+
+
+                const h =
+                    container.clientHeight ||
+                    400;
+
+
+                camera.aspect =
+                    w / h;
+
+
+                camera.updateProjectionMatrix();
+
+
+                renderer.setSize(
+                    w,
+                    h
+                );
+
+            }
+
+
+            window.addEventListener(
+                'resize',
+                resize
+            );
+
+        })();
+
+    </script>
+
+
+    <!-- ================= SITE JS ================= -->
+
+    <script src="script.js"></script>
+
+    <script src="navbar.js"></script>
+    <script>
+
+    window.addEventListener("load", function () {
+
+        const loader =
+            document.getElementById("page-loader");
+
+        if (!loader) return;
+
+        loader.classList.add("loaded");
+
+    });
+
+</script>
+
+
+</body>
+
+</html>
